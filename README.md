@@ -18,4 +18,4 @@ Quarto does not use analytics or tracking of any kind.
 Quarto does not display advertisements.
 
 ## Contact
-sreadout@mac.com
+pleased.exist-7u@icloud.com
